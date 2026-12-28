@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>言葉ノート · JLPT N5–N1 日语词汇学习</title>
+  <meta name="description" content="简洁清爽的 JLPT N5–N1 日语词汇学习网站，收录 7,174 个核心词条、声调、双语释义与例句。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23C2456A'/%3E%3Cg fill='%23FFFFFF'%3E%3Ccircle cx='16' cy='10.2' r='3.5'/%3E%3Ccircle cx='21.5' cy='14.2' r='3.5'/%3E%3Ccircle cx='19.4' cy='20.7' r='3.5'/%3E%3Ccircle cx='12.6' cy='20.7' r='3.5'/%3E%3Ccircle cx='10.5' cy='14.2' r='3.5'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='2.3' fill='%23F7D6DF'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brandLink">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+            <rect width="32" height="32" rx="9" fill="currentColor" opacity="0.12"/>
+            <g fill="currentColor">
+              <circle cx="16" cy="9.8" r="3.4"/>
+              <circle cx="21.9" cy="14.1" r="3.4"/>
+              <circle cx="19.6" cy="21" r="3.4"/>
+              <circle cx="12.4" cy="21" r="3.4"/>
+              <circle cx="10.1" cy="14.1" r="3.4"/>
+            </g>
+            <circle cx="16" cy="16" r="2.2" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong data-i18n="brand.name">言葉ノート</strong>
+          <small data-i18n="brand.tagline">JLPT N5–N1</small>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <button type="button" class="nav-pill is-active" id="navBrowse" data-view="browse">
+          <span data-i18n="nav.browse">词库浏览</span>
+        </button>
+        <button type="button" class="nav-pill" id="navFavorites" data-view="favorites">
+          <span data-i18n="nav.favorites">收藏夹</span>
+          <span class="nav-badge" id="favCountBadge">0</span>
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" data-i18n-aria-label="nav.language" aria-label="界面语言">
+          <button type="button" class="lang-btn" data-lang="zh-CN">中文</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+        </div>
+        <button type="button" class="icon-btn" id="themeToggle" data-i18n-aria-label="nav.theme_dark" aria-label="切换深色模式" title="切换深色模式">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn icon-btn-sponsor" id="sponsorBtn" data-i18n-aria-label="nav.sponsor" data-i18n-title="nav.sponsor" aria-label="支持 / 赞助" title="支持 / 赞助">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17 8h1.5a3 3 0 0 1 0 6H17"/>
+            <path d="M4 8h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8z"/>
+            <path d="M7.5 3.5v2M10.5 3.5v2M13.5 3.5v2"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container main-content">
+    <!-- Hero / Search Section -->
+    <section class="hero" id="heroSection">
+      <h1 class="hero-title" data-i18n="hero.title">轻松查词，静心记日语</h1>
+      <p class="hero-subtitle" id="heroSubtitle">收录 7,174 个 JLPT N5–N1 核心词条，支持假名、汉字与中文即时检索。</p>
+
+      <div class="search-wrap">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"/>
+            <path d="m20 20-3.8-3.8"/>
+          </svg>
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            autocomplete="off"
+            spellcheck="false"
+            data-i18n-placeholder="hero.search_placeholder"
+            placeholder="搜索汉字、假名或中文释义（如：食べる、ごはん、钥匙）"
+          >
+          <button type="button" class="search-clear" id="searchClear" hidden data-i18n-aria-label="hero.search_clear" aria-label="清空搜索">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12"/>
+            </svg>
+          </button>
+          <kbd class="search-kbd" title="/" aria-hidden="true">/</kbd>
+        </div>
+      </div>
+    </section>
+
+    <!-- Favorites Banner (shown in favorites view) -->
+    <section class="favorites-header" id="favoritesHeader" hidden>
+      <div>
+        <h1 class="favorites-title" data-i18n="favorites.title">我的本地收藏</h1>
+        <p class="favorites-subtitle" id="favoritesSubtitle">已收藏 0 个词条 · 数据保存在当前浏览器的 localStorage 中</p>
+      </div>
+      <button type="button" class="btn-ghost" id="clearFavoritesBtn" hidden data-i18n="favorites.clear_all">清空收藏</button>
+    </section>
+
+    <!-- Filters (Browse View) -->
+    <section class="filters-panel" id="filtersPanel" aria-label="Filters">
+      <div class="filter-row">
+        <span class="filter-label" data-i18n="filters.levels_label">JLPT 级别</span>
+        <div class="chip-group level-group" id="levelChips" role="group"></div>
+      </div>
+
+      <div class="filter-row filter-row-topics">
+        <div class="filter-label-row">
+          <span class="filter-label" data-i18n="filters.topics_label">主题筛选</span>
+          <button type="button" class="topics-toggle" id="topicsToggle" aria-expanded="true" hidden>
+            <span data-i18n="filters.toggle_topics_hide">收起主题</span>
+          </button>
+        </div>
+        <div class="chip-group topic-group" id="topicChips" role="group"></div>
+      </div>
+    </section>
+
+    <!-- Results Toolbar -->
+    <div class="toolbar" id="toolbar">
+      <div class="toolbar-left">
+        <p class="results-summary" id="resultsSummary" aria-live="polite"></p>
+        <button type="button" class="reset-link" id="resetFiltersBtn" hidden data-i18n="filters.reset">重置筛选</button>
+      </div>
+      <div class="toolbar-right" id="sortWrap">
+        <label for="sortSelect" class="sort-label" data-i18n="filters.sort_label">排序</label>
+        <select id="sortSelect" class="sort-select">
+          <option value="default" data-i18n="filters.sort_default">默认顺序</option>
+          <option value="kana" data-i18n="filters.sort_kana">假名顺序</option>
+          <option value="level" data-i18n="filters.sort_level">由易到难</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Loading Indicator -->
+    <div class="loading-bar" id="loadingBar" hidden>
+      <span class="spinner" aria-hidden="true"></span>
+      <span id="loadingText" data-i18n="status.loading_index">正在加载词库索引…</span>
+    </div>
+
+    <!-- Error State -->
+    <section class="state-card" id="errorState" hidden>
+      <div class="state-icon state-icon-error" aria-hidden="true">!</div>
+      <h2 data-i18n="status.error_title">数据加载失败</h2>
+      <p data-i18n="status.error_desc">请确认通过本地 HTTP 服务器打开本页面（不要直接双击打开 html 文件），并检查 data/ 目录是否完整。</p>
+      <button type="button" class="btn-primary" id="retryBtn" data-i18n="status.retry">重新加载</button>
+    </section>
+
+    <!-- Empty State -->
+    <section class="state-card" id="emptyState" hidden>
+      <div class="state-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="m20 20-3.5-3.5"/>
+        </svg>
+      </div>
+      <h2 id="emptyTitle" data-i18n="status.no_results_title">没有找到匹配的词条</h2>
+      <p id="emptyDesc" data-i18n="status.no_results_desc">试试换个假名、汉字或更简短的中文关键词，或者重置当前筛选条件。</p>
+      <button type="button" class="btn-primary" id="emptyActionBtn" data-i18n="filters.reset">重置筛选</button>
+    </section>
+
+    <!-- Card Grid -->
+    <section class="card-grid" id="cardGrid" aria-live="polite"></section>
+
+    <!-- Pagination -->
+    <nav class="pagination" id="pagination" hidden aria-label="Pagination">
+      <button type="button" class="page-btn" id="prevPageBtn" data-i18n="pagination.prev">上一页</button>
+      <form class="page-jump" id="pageJumpForm" novalidate>
+        <span class="page-jump-label" id="pageJumpPrefix" data-i18n="pagination.page_prefix">第</span>
+        <input type="number" id="pageJumpInput" class="page-jump-input" min="1" step="1" inputmode="numeric" data-i18n-aria-label="pagination.input_aria" aria-label="输入页码">
+        <span class="page-jump-label" id="pageJumpTotal">/ 1 页</span>
+        <button type="submit" class="page-jump-btn" id="pageJumpBtn" data-i18n="pagination.jump">跳转</button>
+      </form>
+      <button type="button" class="page-btn" id="nextPageBtn" data-i18n="pagination.next">下一页</button>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-attribution">
+        <span data-i18n="footer.attribution_prefix">基础词义与英文释义整理自</span>
+        <a href="https://www.edrdg.org/jmdict/j_jmdict.html" target="_blank" rel="noopener noreferrer" data-i18n="footer.attribution_source">JMdict / EDRDG</a>
+        <span data-i18n="footer.attribution_suffix">词典数据（CC BY-SA 4.0 许可）。</span>
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" class="cc-badge">CC BY-SA 4.0</a>
+      </p>
+      <p class="footer-meta">
+        <span class="voicevox-credit">VOICEVOX:四国めたん / 玄野武宏</span>
+        <span class="meta-sep">·</span>
+        <span data-i18n="footer.note">优先播放本地 MP3 音频，缺失时自动回退至 Web Speech API（ja-JP）。</span>
+        <span class="meta-sep">·</span>
+        <span id="footerWordTotal"></span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating Scroll Buttons -->
+  <div class="scroll-fabs" aria-label="Scroll controls">
+    <button type="button" class="scroll-fab" id="scrollTopBtn" data-i18n-aria-label="scroll.top" data-i18n-title="scroll.top" aria-label="回到顶部" title="回到顶部">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 19V5"/>
+        <path d="m6 11 6-6 6 6"/>
+      </svg>
+    </button>
+    <button type="button" class="scroll-fab" id="scrollBottomBtn" data-i18n-aria-label="scroll.bottom" data-i18n-title="scroll.bottom" aria-label="去到底部" title="去到底部">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 5v14"/>
+        <path d="m6 13 6 6 6-6"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Sponsor Modal -->
+  <div class="modal-backdrop" id="sponsorModal" role="dialog" aria-modal="true" aria-labelledby="sponsorModalTitle" hidden>
+    <div class="sponsor-modal">
+      <div class="sponsor-modal-head">
+        <div>
+          <h2 id="sponsorModalTitle" class="sponsor-modal-title" data-i18n="sponsor.title">支持本站</h2>
+          <p class="sponsor-modal-subtitle" data-i18n="sponsor.subtitle">如果这个日语词汇小站对你有帮助，欢迎请作者喝杯咖啡，用于服务器与持续完善词库。</p>
+        </div>
+        <button type="button" class="icon-btn sponsor-close" id="sponsorCloseBtn" data-i18n-aria-label="sponsor.close" data-i18n-title="sponsor.close" aria-label="关闭" title="关闭">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="sponsor-grid" id="sponsorGrid"></div>
+      <p class="sponsor-modal-tip" data-i18n="sponsor.tip">你可以在 app.js 顶部的 SPONSOR_SLOTS 中随时修改标题、图片路径、说明与链接。</p>
+    </div>
+  </div>
+
+  <!-- Image Lightbox -->
+  <div class="lightbox" id="imageLightbox" role="dialog" aria-modal="true" hidden>
+    <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+    <img class="lightbox-img" id="lightboxImg" alt="">
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

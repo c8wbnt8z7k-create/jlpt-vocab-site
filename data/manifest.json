@@ -1,0 +1,208 @@
+{
+  "name": "JLPT N5–N1 日语像素词卡词库",
+  "version": "1.0.0",
+  "total_words": 7174,
+  "levels": [
+    {
+      "level": "N5",
+      "count": 200,
+      "file": "data/levels/N5.json"
+    },
+    {
+      "level": "N4",
+      "count": 570,
+      "file": "data/levels/N4.json"
+    },
+    {
+      "level": "N3",
+      "count": 1676,
+      "file": "data/levels/N3.json"
+    },
+    {
+      "level": "N2",
+      "count": 1711,
+      "file": "data/levels/N2.json"
+    },
+    {
+      "level": "N1",
+      "count": 3017,
+      "file": "data/levels/N1.json"
+    }
+  ],
+  "topics": [
+    {
+      "slug": "daily_life",
+      "name": "日常生活",
+      "description": "饮食、穿戴、居家、出行、购物与生活起居",
+      "count": 212,
+      "by_level": {
+        "N5": 24,
+        "N4": 22,
+        "N3": 58,
+        "N2": 51,
+        "N1": 57
+      },
+      "file": "data/topics/daily_life.json"
+    },
+    {
+      "slug": "social",
+      "name": "人际社交",
+      "description": "家庭、称谓、沟通、礼仪、协作与社会关系",
+      "count": 246,
+      "by_level": {
+        "N5": 11,
+        "N4": 36,
+        "N3": 83,
+        "N2": 42,
+        "N1": 74
+      },
+      "file": "data/topics/social.json"
+    },
+    {
+      "slug": "emotion",
+      "name": "情感心理",
+      "description": "喜怒哀乐、态度性格、情绪感受与心理活动",
+      "count": 283,
+      "by_level": {
+        "N5": 17,
+        "N4": 31,
+        "N3": 72,
+        "N2": 59,
+        "N1": 104
+      },
+      "file": "data/topics/emotion.json"
+    },
+    {
+      "slug": "work_business",
+      "name": "职场商务",
+      "description": "办公、职业、管理、谈判、任务与业务流程",
+      "count": 283,
+      "by_level": {
+        "N5": 3,
+        "N4": 30,
+        "N3": 65,
+        "N2": 62,
+        "N1": 123
+      },
+      "file": "data/topics/work_business.json"
+    },
+    {
+      "slug": "economy",
+      "name": "经济金融",
+      "description": "市场、交易、价格、收支、产业与金融资产",
+      "count": 179,
+      "by_level": {
+        "N5": 2,
+        "N4": 12,
+        "N3": 61,
+        "N2": 23,
+        "N1": 81
+      },
+      "file": "data/topics/economy.json"
+    },
+    {
+      "slug": "law_politics",
+      "name": "法律政治",
+      "description": "政府、法规、权利、治理、外交与公共制度",
+      "count": 218,
+      "by_level": {
+        "N5": 4,
+        "N4": 8,
+        "N3": 56,
+        "N2": 35,
+        "N1": 115
+      },
+      "file": "data/topics/law_politics.json"
+    },
+    {
+      "slug": "society_news",
+      "name": "社会新闻",
+      "description": "公共议题、事件变化、趋势现象与观点评价",
+      "count": 2157,
+      "by_level": {
+        "N5": 64,
+        "N4": 147,
+        "N3": 492,
+        "N2": 558,
+        "N1": 896
+      },
+      "file": "data/topics/society_news.json"
+    },
+    {
+      "slug": "nature_env",
+      "name": "自然环境",
+      "description": "地形气候、动植物、生态资源、时间与空间",
+      "count": 159,
+      "by_level": {
+        "N5": 5,
+        "N4": 29,
+        "N3": 42,
+        "N2": 26,
+        "N1": 57
+      },
+      "file": "data/topics/nature_env.json"
+    },
+    {
+      "slug": "tech_medical",
+      "name": "科技医疗",
+      "description": "科学原理、设备软件、身体部位与医疗健康",
+      "count": 380,
+      "by_level": {
+        "N5": 11,
+        "N4": 29,
+        "N3": 86,
+        "N2": 87,
+        "N1": 167
+      },
+      "file": "data/topics/tech_medical.json"
+    },
+    {
+      "slug": "culture_art",
+      "name": "文化艺术",
+      "description": "文学、美术、音乐、影视、历史与传统习俗",
+      "count": 253,
+      "by_level": {
+        "N5": 2,
+        "N4": 25,
+        "N3": 64,
+        "N2": 61,
+        "N1": 101
+      },
+      "file": "data/topics/culture_art.json"
+    },
+    {
+      "slug": "education",
+      "name": "教育学习",
+      "description": "学校、考试、阅读写作、思维逻辑与知识研究",
+      "count": 422,
+      "by_level": {
+        "N5": 12,
+        "N4": 38,
+        "N3": 104,
+        "N2": 123,
+        "N1": 145
+      },
+      "file": "data/topics/education.json"
+    },
+    {
+      "slug": "actions_states",
+      "name": "动作状态",
+      "description": "常用动词、形容词、副词、程度与抽象状态",
+      "count": 2906,
+      "by_level": {
+        "N5": 67,
+        "N4": 220,
+        "N3": 629,
+        "N2": 685,
+        "N1": 1305
+      },
+      "file": "data/topics/actions_states.json"
+    }
+  ],
+  "files": {
+    "search_index": "data/search_index.json",
+    "all_words": "data/all_words.json"
+  },
+  "image_path_pattern": "{IMAGE_BASE_URL}/{level}/{order:04d}_{head}.jpg",
+  "attribution": "基础词义与英文释义整理自 JMdict / EDRDG 词典数据（CC BY-SA 4.0 许可），公开部署时请在网站页脚保留署名。"
+}

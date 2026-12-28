@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "lang": "en",
+    "title": "Kotoba Note · JLPT N5–N1 Japanese Vocabulary",
+    "description": "A clean, calm JLPT N5–N1 Japanese vocabulary study app with 7,174 core words, pitch accents, bilingual definitions, and example sentences."
+  },
+  "brand": {
+    "name": "Kotoba Note",
+    "tagline": "JLPT N5–N1"
+  },
+  "nav": {
+    "browse": "Browse",
+    "favorites": "Saved",
+    "theme_light": "Switch to light mode",
+    "theme_dark": "Switch to dark mode",
+    "sponsor": "Support / Sponsor",
+    "language": "UI Language"
+  },
+  "hero": {
+    "title": "Learn Japanese words, calmly",
+    "subtitle": "Search {count} JLPT N5–N1 entries instantly by kanji, kana, or Chinese meaning.",
+    "search_placeholder": "Search kanji, kana, or Chinese (e.g. 食べる, ごはん, 钥匙)",
+    "search_clear": "Clear search",
+    "search_shortcut": "Press / to search"
+  },
+  "filters": {
+    "levels_label": "JLPT Level",
+    "all_levels": "All",
+    "topics_label": "Topics",
+    "all_topics": "All topics",
+    "toggle_topics_show": "Show topics",
+    "toggle_topics_hide": "Hide topics",
+    "reset": "Reset filters",
+    "scope_global": "Search across all levels",
+    "sort_label": "Sort",
+    "sort_default": "Default",
+    "sort_kana": "Kana order",
+    "sort_level": "N5 to N1"
+  },
+  "status": {
+    "loading_index": "Loading search index…",
+    "loading_words": "Loading word details…",
+    "results_count": "{count} words",
+    "results_showing": "Showing {start}–{end} of {count}",
+    "results_for": "Results for “{query}”",
+    "no_results_title": "No matching words found",
+    "no_results_desc": "Try another kana, kanji, or shorter keyword, or reset the active filters.",
+    "favorites_empty_title": "No saved words yet",
+    "favorites_empty_desc": "Tap the bookmark icon on any vocabulary card to save words locally in your browser.",
+    "go_browse": "Browse vocabulary",
+    "error_title": "Failed to load data",
+    "error_desc": "Please serve this folder over a local HTTP server (not file://) and verify the data/ directory is intact.",
+    "retry": "Retry"
+  },
+  "card": {
+    "speak_word": "Pronounce word",
+    "speak_example": "Read example",
+    "speaking": "Speaking…",
+    "tts_unsupported": "Web Speech API is not supported in this browser",
+    "tts_no_jp_voice": "No Japanese voice detected; using default system voice",
+    "fav_add": "Save",
+    "fav_remove": "Saved",
+    "alt_form": "Kanji",
+    "pitch_label": "Pitch",
+    "example_label": "Example",
+    "details_show": "Show senses & kanji breakdown",
+    "details_hide": "Hide details",
+    "senses_title": "All senses & examples",
+    "kanji_title": "Kanji breakdown",
+    "zh_label": "ZH",
+    "en_label": "EN",
+    "context_prefix": "Note: "
+  },
+  "pitch": {
+    "heiban": "Heiban",
+    "atamadaka": "Atamadaka",
+    "nakadaka": "Nakadaka",
+    "odaka": "Odaka"
+  },
+  "topics": {
+    "daily_life": "Daily Life",
+    "social": "Social",
+    "emotion": "Emotion & Mind",
+    "work_business": "Work & Business",
+    "economy": "Economy & Finance",
+    "law_politics": "Law & Politics",
+    "society_news": "Society & News",
+    "nature_env": "Nature & Env",
+    "tech_medical": "Tech & Medical",
+    "culture_art": "Culture & Art",
+    "education": "Education",
+    "actions_states": "Actions & States"
+  },
+  "pagination": {
+    "prev": "Previous",
+    "next": "Next",
+    "page_info": "Page {page} of {total}",
+    "page_prefix": "Page",
+    "page_total": "of {total}",
+    "jump": "Go",
+    "input_aria": "Page number"
+  },
+  "scroll": {
+    "top": "Back to top",
+    "bottom": "Go to bottom"
+  },
+  "sponsor": {
+    "title": "Support this site",
+    "subtitle": "If this Japanese vocabulary app helps your study, consider buying me a coffee to support hosting and updates.",
+    "close": "Close",
+    "qr_placeholder": "QR code pending",
+    "open_link": "Open link",
+    "slot1_title": "WeChat Tip",
+    "slot1_desc": "Scan with WeChat to send a tip",
+    "slot2_title": "Alipay",
+    "slot2_desc": "Scan with Alipay to support",
+    "slot3_title": "Buy Me a Coffee / PayPay / Other",
+    "slot3_desc": "Replace with an international QR code or link",
+    "tip": "Customize titles, image paths, descriptions, and links in SPONSOR_SLOTS at the top of app.js."
+  },
+  "favorites": {
+    "title": "Saved Words",
+    "subtitle": "{count} saved · Stored locally in your browser via localStorage",
+    "clear_all": "Clear all",
+    "clear_confirm": "Remove all {count} saved words from localStorage?"
+  },
+  "toast": {
+    "fav_added": "Saved “{word}”",
+    "fav_removed": "Removed “{word}”",
+    "fav_cleared": "All saved words cleared"
+  },
+  "footer": {
+    "attribution_prefix": "Core glosses and English definitions are derived from",
+    "attribution_source": "JMdict / EDRDG",
+    "attribution_suffix": "dictionary data (licensed under CC BY-SA 4.0).",
+    "note": "Plays local MP3 audio first, automatically falling back to Web Speech API (ja-JP) when unavailable.",
+    "word_total": "{count} JLPT N5–N1 entries"
+  }
+}

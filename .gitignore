@@ -1,0 +1,15 @@
+# Media & generated audio (deployed separately / CDN)
+images/
+audio/
+*.wav
+
+# Local editor / tooling & logs
+.antigravity/
+__pycache__/
+*.py[cod]
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

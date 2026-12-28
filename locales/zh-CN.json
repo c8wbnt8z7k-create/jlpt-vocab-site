@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "lang": "zh-CN",
+    "title": "言葉ノート · JLPT N5–N1 日语词汇学习",
+    "description": "简洁清爽的 JLPT N5–N1 日语词汇学习网站，收录 7,174 个核心词条、声调、双语释义与例句。"
+  },
+  "brand": {
+    "name": "言葉ノート",
+    "tagline": "JLPT N5–N1"
+  },
+  "nav": {
+    "browse": "词库浏览",
+    "favorites": "收藏夹",
+    "theme_light": "切换浅色模式",
+    "theme_dark": "切换深色模式",
+    "sponsor": "支持 / 赞助",
+    "language": "界面语言"
+  },
+  "hero": {
+    "title": "轻松查词，静心记日语",
+    "subtitle": "收录 {count} 个 JLPT N5–N1 核心词条，支持假名、汉字与中文即时检索。",
+    "search_placeholder": "搜索汉字、假名或中文释义（如：食べる、ごはん、钥匙）",
+    "search_clear": "清空搜索",
+    "search_shortcut": "按 / 聚焦搜索"
+  },
+  "filters": {
+    "levels_label": "JLPT 级别",
+    "all_levels": "全部",
+    "topics_label": "主题筛选",
+    "all_topics": "全部主题",
+    "toggle_topics_show": "展开主题",
+    "toggle_topics_hide": "收起主题",
+    "reset": "重置筛选",
+    "scope_global": "全部级别搜索",
+    "sort_label": "排序",
+    "sort_default": "默认顺序",
+    "sort_kana": "假名顺序",
+    "sort_level": "由易到难"
+  },
+  "status": {
+    "loading_index": "正在加载词库索引…",
+    "loading_words": "正在按需加载词条详情…",
+    "results_count": "共 {count} 个词条",
+    "results_showing": "显示第 {start}–{end} 条，共 {count} 条",
+    "results_for": "「{query}」的搜索结果",
+    "no_results_title": "没有找到匹配的词条",
+    "no_results_desc": "试试换个假名、汉字或更简短的中文关键词，或者重置当前筛选条件。",
+    "favorites_empty_title": "收藏夹还是空的",
+    "favorites_empty_desc": "点击词汇卡片右上角的收藏按钮，把想重点复习的单词保存在本地浏览器中。",
+    "go_browse": "去浏览词库",
+    "error_title": "数据加载失败",
+    "error_desc": "请确认通过本地 HTTP 服务器打开本页面（不要直接双击打开 html 文件），并检查 data/ 目录是否完整。",
+    "retry": "重新加载"
+  },
+  "card": {
+    "speak_word": "朗读单词",
+    "speak_example": "朗读例句",
+    "speaking": "朗读中…",
+    "tts_unsupported": "当前浏览器不支持 Web Speech API 语音朗读",
+    "tts_no_jp_voice": "未检测到日语语音包，将尝试使用默认语音朗读",
+    "fav_add": "收藏",
+    "fav_remove": "取消收藏",
+    "alt_form": "汉字",
+    "pitch_label": "声调",
+    "example_label": "例句",
+    "details_show": "展开多义项与汉字拆解",
+    "details_hide": "收起详情",
+    "senses_title": "完整释义与例句",
+    "kanji_title": "汉字拆解",
+    "zh_label": "中",
+    "en_label": "英",
+    "context_prefix": "语境："
+  },
+  "pitch": {
+    "heiban": "平板型",
+    "atamadaka": "頭高型",
+    "nakadaka": "中高型",
+    "odaka": "尾高型"
+  },
+  "topics": {
+    "daily_life": "日常生活",
+    "social": "人际社交",
+    "emotion": "情感心理",
+    "work_business": "职场商务",
+    "economy": "经济金融",
+    "law_politics": "法律政治",
+    "society_news": "社会新闻",
+    "nature_env": "自然环境",
+    "tech_medical": "科技医疗",
+    "culture_art": "文化艺术",
+    "education": "教育学习",
+    "actions_states": "动作状态"
+  },
+  "pagination": {
+    "prev": "上一页",
+    "next": "下一页",
+    "page_info": "第 {page} / {total} 页",
+    "page_prefix": "第",
+    "page_total": "/ {total} 页",
+    "jump": "跳转",
+    "input_aria": "输入页码"
+  },
+  "scroll": {
+    "top": "回到顶部",
+    "bottom": "去到底部"
+  },
+  "sponsor": {
+    "title": "支持本站",
+    "subtitle": "如果这个日语词汇小站对你有帮助，欢迎请作者喝杯咖啡，用于服务器与持续完善词库。",
+    "close": "关闭",
+    "qr_placeholder": "待上传收款码",
+    "open_link": "前往链接",
+    "slot1_title": "微信赞赏码",
+    "slot1_desc": "保存或使用微信扫一扫赞赏支持",
+    "slot2_title": "支付宝",
+    "slot2_desc": "保存或使用支付宝扫一扫支持",
+    "slot3_title": "Buy Me a Coffee / PayPay / 其他",
+    "slot3_desc": "可在此替换海外赞助二维码或链接",
+    "tip": "你可以在 app.js 顶部的 SPONSOR_SLOTS 中随时修改标题、图片路径、说明与链接。"
+  },
+  "favorites": {
+    "title": "我的本地收藏",
+    "subtitle": "已收藏 {count} 个词条 · 数据保存在当前浏览器的 localStorage 中",
+    "clear_all": "清空收藏",
+    "clear_confirm": "确定要清空全部 {count} 个本地收藏词条吗？"
+  },
+  "toast": {
+    "fav_added": "已收藏「{word}」",
+    "fav_removed": "已取消收藏「{word}」",
+    "fav_cleared": "已清空收藏夹"
+  },
+  "footer": {
+    "attribution_prefix": "基础词义与英文释义整理自",
+    "attribution_source": "JMdict / EDRDG",
+    "attribution_suffix": "词典数据（CC BY-SA 4.0 许可）。",
+    "note": "优先播放本地 MP3 音频，缺失时自动回退至 Web Speech API（ja-JP）。",
+    "word_total": "共收录 {count} 个 JLPT N5–N1 词条"
+  }
+}
